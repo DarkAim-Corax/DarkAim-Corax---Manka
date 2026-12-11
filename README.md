@@ -1,2 +1,2 @@
-# DarkAim-Corax---Manka
+# DarkAim_Corax-Manka
 Script
