@@ -1,0 +1,2 @@
+# DarkAim-Corax---Manka
+Script
